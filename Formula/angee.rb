@@ -6,7 +6,7 @@
 class Angee < Formula
   desc "Self-managed stack manager for agent-native applications"
   homepage "https://angee.ai"
-  # No `version`: Homebrew scans 0.29.1 from the release URLs, and
+  # No `version`: Homebrew scans 0.29.2 from the release URLs, and
   # `brew audit --strict` rejects declaring it twice.
 
   # process-compose runs `runtime: local` services. Installing it here also
@@ -22,23 +22,23 @@ class Angee < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-darwin-amd64.tar.gz"
-      sha256 "9676299728463024f9845ee0642f576a01586166e911ef4135257aa9bb3a25df"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.2/angee-darwin-amd64.tar.gz"
+      sha256 "6002132fed5b72763c4def132db6cbb2a7b2be40b488f6091dc34413c2d8c756"
     end
     on_arm do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-darwin-arm64.tar.gz"
-      sha256 "193d94d30953ead3c3427ce003f262ccdbcd8896a6499a37bd2b2eb5888a9bdb"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.2/angee-darwin-arm64.tar.gz"
+      sha256 "804439e6bb7bb0e639a1c827ffc95a6e077dac8338b3df7c66116fcbc5a2e4ae"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-linux-amd64.tar.gz"
-      sha256 "9e59a00a0cdef733be4ff7e743d684ac85f3ff9799e5998fc25cfd47d93083a5"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.2/angee-linux-amd64.tar.gz"
+      sha256 "d4031adf9fbea5e076951dc710107e94a5fe790f8081f9d50c9ce535b61d6bdb"
     end
     on_arm do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-linux-arm64.tar.gz"
-      sha256 "ec4171abd4a4c82ae569dab443b80a23f93e2b9e3838c85f83035dadc0e41566"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.2/angee-linux-arm64.tar.gz"
+      sha256 "13309586b4d5c143ebf78cab801f125a9ad463b9c07fddb1250ae6d6790dffdd"
     end
   end
 
