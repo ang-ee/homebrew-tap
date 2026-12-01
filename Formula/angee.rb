@@ -6,7 +6,7 @@
 class Angee < Formula
   desc "Self-managed stack manager for agent-native applications"
   homepage "https://angee.ai"
-  # No `version`: Homebrew scans 0.29.0 from the release URLs, and
+  # No `version`: Homebrew scans 0.29.1 from the release URLs, and
   # `brew audit --strict` rejects declaring it twice.
 
   # process-compose runs `runtime: local` services. Installing it here also
@@ -22,23 +22,23 @@ class Angee < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-darwin-amd64.tar.gz"
-      sha256 "5ee8975ba0a3672d4467fbc8f3fcc19c8118eec9c0c9b56fe59fe1990f7c0788"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-darwin-amd64.tar.gz"
+      sha256 "9676299728463024f9845ee0642f576a01586166e911ef4135257aa9bb3a25df"
     end
     on_arm do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-darwin-arm64.tar.gz"
-      sha256 "4adf6de581037e3633eab7306c67ca5fe6e6bfe2dcb3274d0b948de59dffd285"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-darwin-arm64.tar.gz"
+      sha256 "193d94d30953ead3c3427ce003f262ccdbcd8896a6499a37bd2b2eb5888a9bdb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-linux-amd64.tar.gz"
-      sha256 "eab6a303c950fab863af9de0fb2775e9828081358dd8a4b3901e6e0f8fd1a2fc"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-linux-amd64.tar.gz"
+      sha256 "9e59a00a0cdef733be4ff7e743d684ac85f3ff9799e5998fc25cfd47d93083a5"
     end
     on_arm do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-linux-arm64.tar.gz"
-      sha256 "169b4fcdca4926e7abe1f5611aa2a275d1fbc9eb722b4bf3a2618c39e4e56ce5"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.1/angee-linux-arm64.tar.gz"
+      sha256 "ec4171abd4a4c82ae569dab443b80a23f93e2b9e3838c85f83035dadc0e41566"
     end
   end
 
