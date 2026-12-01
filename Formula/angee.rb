@@ -6,7 +6,7 @@
 class Angee < Formula
   desc "Self-managed stack manager for agent-native applications"
   homepage "https://angee.ai"
-  # No `version`: Homebrew scans 0.28.0 from the release URLs, and
+  # No `version`: Homebrew scans 0.29.0 from the release URLs, and
   # `brew audit --strict` rejects declaring it twice.
 
   # process-compose runs `runtime: local` services. Installing it here also
@@ -22,23 +22,23 @@ class Angee < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.28.0/angee-darwin-amd64.tar.gz"
-      sha256 "c1cbd31b77502e025ef9515f575b3a2994b332350859ab9a421d737dd9414f5a"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-darwin-amd64.tar.gz"
+      sha256 "5ee8975ba0a3672d4467fbc8f3fcc19c8118eec9c0c9b56fe59fe1990f7c0788"
     end
     on_arm do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.28.0/angee-darwin-arm64.tar.gz"
-      sha256 "e7d7734a901b10c1303aed477815dd694738d9eb788155f16f401ced4a2eae3f"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-darwin-arm64.tar.gz"
+      sha256 "4adf6de581037e3633eab7306c67ca5fe6e6bfe2dcb3274d0b948de59dffd285"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.28.0/angee-linux-amd64.tar.gz"
-      sha256 "be451d039d645d7d236108b744bf3a78ceed0f2f2931a8cbd1a817ae693f1868"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-linux-amd64.tar.gz"
+      sha256 "eab6a303c950fab863af9de0fb2775e9828081358dd8a4b3901e6e0f8fd1a2fc"
     end
     on_arm do
-      url "https://github.com/ang-ee/angee-operator/releases/download/v0.28.0/angee-linux-arm64.tar.gz"
-      sha256 "c5965d8288dd8bebb27f50f40ca492182be46cc352caf1e39f92fb6837d0c69d"
+      url "https://github.com/ang-ee/angee-operator/releases/download/v0.29.0/angee-linux-arm64.tar.gz"
+      sha256 "169b4fcdca4926e7abe1f5611aa2a275d1fbc9eb722b4bf3a2618c39e4e56ce5"
     end
   end
 
